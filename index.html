@@ -1,0 +1,42 @@
+<!-- Built by @frenkiofficial — https://github.com/frenkiofficial -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Website Audit Lite</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div>
+    <h1>AI Website Audit Lite</h1>
+    <p>A 60-second health check for a small-business website — score, findings, and the fixes that matter most.</p>
+  </div>
+  <div class="actions">
+    <button class="primary" id="copyBtn">Copy audit report</button>
+    <button class="ghost" id="resetBtn">Reset demo</button>
+  </div>
+</header>
+<section class="stats">
+  <div class="card"><span>Overall score</span><strong id="statScore">–</strong></div>
+  <div class="card"><span>Grade</span><strong id="statGrade">–</strong></div>
+  <div class="card"><span>Checks passed</span><strong id="statPassed">–</strong></div>
+  <div class="card"><span>Points to gain</span><strong id="statGain">–</strong></div>
+</section>
+<section class="toolbar">
+  <div id="presets" aria-label="Sample websites"></div>
+</section>
+<p id="countLine" class="count"></p>
+<main>
+  <section aria-label="Audit checks">
+    <h2 class="colhead">Checks — untick anything the site is missing</h2>
+    <div id="checks"></div>
+  </section>
+  <aside id="detail" aria-label="Findings and recommendations"></aside>
+</main>
+<footer>Built by <a href="https://github.com/frenkiofficial">@frenkiofficial</a></footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
